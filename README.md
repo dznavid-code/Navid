@@ -1,2 +1,2 @@
 # Navid
-›ﬁ
+Dznavid@gmail.com
